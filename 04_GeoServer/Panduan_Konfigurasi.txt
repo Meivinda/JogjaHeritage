@@ -1,0 +1,9 @@
+PANDUAN REPRODUKSI GEOSERVER (konfigurasi ulang, bukan ekspor konfigurasi asli)
+1. Aktifkan PostgreSQL/PostGIS dan GeoServer. Pulihkan database mengikuti README.
+2. Login ke GeoServer menggunakan akun administrator setempat.
+3. Workspaces > Add new workspace: Name jogjaheritage. URI contoh: urn:jogjaheritage (gunakan URI asli jika diketahui).
+4. Stores > Add new Store > PostGIS. Pilih workspace jogjaheritage; isi nama store bebas, host 127.0.0.1, port 5432, database jogjaheritage_v2, schema public, user geoserver_user dan password setempat. Jika layanan berjalan pada container/komputer berbeda, sesuaikan host.
+5. Publish tabel cagar_budaya, kemantren, kelurahan, jalan dari store tersebut. Periksa native CRS dan declared CRS EPSG:32749, hitung bounding boxes, pilih style sesuai tipe geometri. Gunakan style asli jika tersedia.
+6. Pastikan layanan WMS dan WFS aktif. Buka GetCapabilities dari Endpoint_WMS_WFS.txt. Pastikan layer tercantum dan jumlah fitur WFS tidak dibatasi di bawah jumlah dataset; jika ada paging, pastikan klien mengambil semua halaman.
+7. Di QGIS, buat koneksi WMS/WMTS dan WFS / OGC API - Features menggunakan URL masing-masing. Tambahkan layer dan uji tampilan; buka tabel atribut untuk WFS.
+Catatan: nama store, URI workspace, dan style di sini merupakan panduan rekonstruksi. Konfigurasi asli tidak tersedia pada paket pendukung ini. Jangan menyertakan password atau konfigurasi keamanan GeoServer tanpa sanitasi.

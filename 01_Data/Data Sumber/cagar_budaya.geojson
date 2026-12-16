@@ -1,0 +1,1149 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.36775,
+          -7.790361
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4004",
+        "nama": "Gardu ANIEM Jalan Abu Bakar Ali",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Danurejan",
+        "alamat": "Jl. Abu Bakar Ali",
+        "nomor_sk": "SK GUB DIY No 69 Tahun 2025",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4004/bangunan-gardu-aniem-di-jalan-abu-bakar-ali",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.366881,
+          -7.790609
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "122",
+        "nama": "Hotel Grand Inna Malioboro",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Danurejan",
+        "alamat": "Jl. Malioboro 60",
+        "nomor_sk": "52/M/2023",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/122/displayrecords-i-nama-warisan",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.37233,
+          -7.795856
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4977",
+        "nama": "SDN Lempuyangwangi Yogyakarta",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Danurejan",
+        "alamat": "Jl. Hayam Wuruk 9",
+        "nomor_sk": "",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4977/displayrecords-i-nama-warisan",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.366061,
+          -7.790082
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4007",
+        "nama": "Hollandse Trapgevelhuis Eks-Salon en Coiffeur",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gedongtengen",
+        "alamat": "Jl. Malioboro",
+        "nomor_sk": "265/KEP/2024",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4007/displayrecords-i-nama-warisan",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.37488005672,
+          -7.7828262432258
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "5041",
+        "nama": "Bangunan Jl. Jenderal Sudirman 45 (Satlantas)",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondokusuman",
+        "alamat": "Jl. Jenderal Sudirman 45",
+        "nomor_sk": "PM.89/PW.007/MKP/2011",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/5041/displayrecords-i-nama-warisan",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.37450661051,
+          -7.7839111071272
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1022",
+        "nama": "Kantor Dinas Pariwisata Yogyakarta",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondokusuman",
+        "alamat": "Jl. Suroto 11",
+        "nomor_sk": "237 Tahun 2017",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1022/kantor-dinas-pariwisata-yogyakarta",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.368897,
+          -7.787335
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1068",
+        "nama": "Mess Dirjen Perbendaharaan",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondokusuman",
+        "alamat": "Jl. Ahmad Jazuli 6",
+        "nomor_sk": "",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1068/mess-dirjen-perbendaharaan",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.373572,
+          -7.784744
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1889",
+        "nama": "Noviciat CSA",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondokusuman",
+        "alamat": "Jl. Supadi 17",
+        "nomor_sk": "195/KEP/2019",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1889/noviciat-csa",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.375499,
+          -7.787576
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1906",
+        "nama": "Rumah Dinas Komandan Resimen 072/Pamungkas",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondokusuman",
+        "alamat": "Jl. Yos Sudarso 36",
+        "nomor_sk": "239/KEP/2017",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1906/displayrecords-i-nama-warisan",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.372968,
+          -7.788088
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4349",
+        "nama": "Rumah Jalan Abu Bakar Ali 24",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondokusuman",
+        "alamat": "Jl. Abu Bakar Ali 24",
+        "nomor_sk": "",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4349/bangunan-jl-abu-bakar-ali-24",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.37406,
+          -7.785629
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4320",
+        "nama": "Rumah Jalan Sajiono 15",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondokusuman",
+        "alamat": "Jl. Sajiono 15",
+        "nomor_sk": "195/KEP/2019",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4320/displayrecords-i-nama-warisan",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.37404,
+          -7.7855
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1862",
+        "nama": "Rumah Tinggal PT Sarana Yogya Ventura",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondokusuman",
+        "alamat": "Jl. Yos Sudarso 25",
+        "nomor_sk": "PM.89/PW.007/MKP/2011",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1862/rumah-tinggal-pt-sarana-yogya-ventura",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.373641,
+          -7.78637
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4729",
+        "nama": "SMA Negeri 3 Yogyakarta",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondokusuman",
+        "alamat": "Jl. Yos Sudarso 7",
+        "nomor_sk": "PM.07/PW.007/MKP/2010",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4729/displayrecords-i-nama-warisan",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3823166,
+          -7.7878456
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "905",
+        "nama": "UPT Balai Yasa Yogyakarta",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondokusuman",
+        "alamat": "Jl. Kusbini",
+        "nomor_sk": "210/KEP/2010",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/905/upt-balai-yasa-yogyakarta",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.36611,
+          -7.800277
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4327",
+        "nama": "Benteng Vredeburg",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondomanan",
+        "alamat": "Jl. Jend. A. Yani 6",
+        "nomor_sk": "249/M/2013",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4327/benteng-vredeburg",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.368505,
+          -7.80069
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4957",
+        "nama": "Gedung Arsip BPN Jalan Sriwedani 6",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondomanan",
+        "alamat": "Jl. Sriwedani 6",
+        "nomor_sk": "",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4957/displayrecords-i-nama-warisan",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.364576,
+          -7.801918
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1789",
+        "nama": "Gedung KONI",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondomanan",
+        "alamat": "Jl. Pangurakan 4",
+        "nomor_sk": "",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1789/gedung-koni",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3695549,
+          -7.8018706
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1328",
+        "nama": "Klenteng Gondomanan",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondomanan",
+        "alamat": "Jl. Brigjen Katamso 3",
+        "nomor_sk": "PM.25/PW.007/MKP/2007",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1328/klentenggondomanan",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.363611,
+          -7.8
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "2045",
+        "nama": "Kompleks Gedung Agung",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondomanan",
+        "alamat": "Jl. Margomulyo 3",
+        "nomor_sk": "",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/2045/kompleks-gedung-agung",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.36388,
+          -7.80246
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "644",
+        "nama": "Museum Sonobudoyo",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondomanan",
+        "alamat": "Jl. Pangurakan 6",
+        "nomor_sk": "353/KEP/2024",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/644/museum",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.36677,
+          -7.79346
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4916",
+        "nama": "Rumah Jalan Ketandan Lor 35",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondomanan",
+        "alamat": "Jl. Ketandan Lor 35",
+        "nomor_sk": "379 Tahun 2023",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4916/displayrecords-i-nama-warisan",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.36652695176,
+          -7.7985161597534
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4307",
+        "nama": "Rumah-Toko Ketandan Kidul Nomor 41",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondomanan",
+        "alamat": "Jl. Ketandan Kidul 41",
+        "nomor_sk": "195/KEP/2021",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4307/displayrecords-i-nama-warisan",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3627722,
+          -7.7989714
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "980",
+        "nama": "SDN Ngupasan Yogyakarta",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Gondomanan",
+        "alamat": "Jl. Reksobayan 6",
+        "nomor_sk": "",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/980/sdn-ngupasan-yogyakarta",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Pasca Kemerdekaan",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.365199,
+          -7.786799
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1809",
+        "nama": "Bangunan Utama Hotel Toegoe",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Jetis",
+        "alamat": "Jl. Pangeran Mangkubumi 2",
+        "nomor_sk": "013/M/2014",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1809/hotel-toegoe",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.36766791753,
+          -7.778184455461
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "169",
+        "nama": "Bapel Jamkesos",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Jetis",
+        "alamat": "Jl. Prof. Dr. Sardjito 5",
+        "nomor_sk": "210/KEP/2010",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/169/bapeljamkesos",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3672278,
+          -7.7796494
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1844",
+        "nama": "GKPN PPRI DIY",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Jetis",
+        "alamat": "Jl. A.M. Sangaji 41",
+        "nomor_sk": "PM.89/PW.007/MKP/2011",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1844/gkpnppridiy",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.365818,
+          -7.783209
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4009",
+        "nama": "Gedung Jefferson",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Jetis",
+        "alamat": "Jl. Diponegoro 19",
+        "nomor_sk": "303/2021",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4009/gedung-jefferson-di-jalan-diponegoro-nomor-19-yogyakarta",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Pasca Kemerdekaan",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3677821,
+          -7.774611805
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "106",
+        "nama": "KODIM 0734/Yogyakarta",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Jetis",
+        "alamat": "Jl. A.M. Sangaji 48",
+        "nomor_sk": "PM.89/PW.007/MKP/2011",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/106/kodim-0734-yogyakarta",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.36694,
+          -7.785507
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1845",
+        "nama": "Kantor Kedaulatan Rakyat",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Jetis",
+        "alamat": "Jl. Margo Utomo 38 dan 40",
+        "nomor_sk": "214/M.2017",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1845/kantor-kedaulatan-rakyat",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.3609186598,
+          -7.7853923373713
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "115",
+        "nama": "SMA 17",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Jetis",
+        "alamat": "Jl. Tentara Pelajar 24",
+        "nomor_sk": "210/KEP/2010",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/115/sma-17",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.368077,
+          -7.777362
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "116",
+        "nama": "SMA Negeri 11 Yogyakarta",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Jetis",
+        "alamat": "Jl. A.M. Sangaji 50",
+        "nomor_sk": "252/2024",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/116/sma-negeri-11-yogyakarta",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.399753,
+          -7.830277
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4967",
+        "nama": "Rumah Tradisional Kotagede KG III/723",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Kotagede",
+        "alamat": "Alun-alun KG III/723",
+        "nomor_sk": "",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4967/displayrecords-i-nama-warisan",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Islam",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.399498,
+          -7.83091
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4969",
+        "nama": "Rumah Tradisional Kotagede KG III/771",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Kotagede",
+        "alamat": "Alun-alun KG III/771",
+        "nomor_sk": "",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4969/displayrecords-i-nama-warisan",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Tradisional Jawa",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.399607,
+          -7.830946
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4970",
+        "nama": "Rumah Tradisional Kotagede KG III/774",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Kotagede",
+        "alamat": "Alun-alun KG III/774",
+        "nomor_sk": "",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4970/displayrecords-i-nama-warisan",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Tradisional Jawa",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.399783,
+          -7.831123
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4971",
+        "nama": "Rumah Tradisional Kotagede KG III/776",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Kotagede",
+        "alamat": "Alun-alun KG III/776",
+        "nomor_sk": "",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4971/displayrecords-i-nama-warisan",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Tradisional Jawa",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.400158,
+          -7.831118
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4972",
+        "nama": "Rumah Tradisional Kotagede KG III/779",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Kotagede",
+        "alamat": "Alun-alun KG III/779",
+        "nomor_sk": "",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4972/displayrecords-i-nama-warisan",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Tradisional Jawa",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.39053,
+          -7.82195
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1922",
+        "nama": "Rumah di Jalan Tegalgendu Nomor 7",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Kotagede",
+        "alamat": "Jl. Tegalgendu 7",
+        "nomor_sk": "KepWal Yogyakarta 385 Tahun 2023",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1922/rumah-kalang-kotagede",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.36405623811,
+          -7.8067925203344
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4303",
+        "nama": "Bangsal Pancaniti",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Kraton",
+        "alamat": "Kompleks Kraton",
+        "nomor_sk": "187/KEP/2020",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4303/bangsal-pancaniti-kraton-yogyakarta",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Islam",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.36419324502,
+          -7.8071766907053
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4306",
+        "nama": "Bangsal Trajumas",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Kraton",
+        "alamat": "Kompleks Kraton",
+        "nomor_sk": "188/KEP/2020",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4306/bangsal-trajumas-",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.356258,
+          -7.808613
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4389",
+        "nama": "Benteng Kraton Yogyakarta",
+        "kategori": "Struktur",
+        "kemantren_sumber": "Kraton",
+        "alamat": "Plengkung Jagabaya",
+        "nomor_sk": "192/KEP/2019",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4389/struktur-cagar-budaya-benteng-kraton-yogyakarta",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.35705173973,
+          -7.8082532677769
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1877",
+        "nama": "Dalem Kaneman",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Kraton",
+        "alamat": "Jl. Kadipaten Kidul 44",
+        "nomor_sk": "210/KEP/2010",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1877/dalem-kaneman",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Tradisional Jawa",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.368067,
+          -7.808414
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1374",
+        "nama": "Dalem Wironegaran",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Kraton",
+        "alamat": "Jl. Suryomentaraman Kulon 29/30",
+        "nomor_sk": "210/KEP/2010",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1374/dalem-wironegaran",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Islam",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.36378711041,
+          -7.8077109149473
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "156",
+        "nama": "Gedhong Prabayeksa dan Bangsal Kencana",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Kraton",
+        "alamat": "Kompleks Kraton",
+        "nomor_sk": "218/KEP/2020",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/156/gedhong-prabayeksa-dan-bangsal-kencana-kraton-yogyakarta",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Islam",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.36333,
+          -7.80667
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "841",
+        "nama": "Kraton Yogyakarta",
+        "kategori": "Situs",
+        "kemantren_sumber": "Kraton",
+        "alamat": "",
+        "nomor_sk": "PM.07/PW.007/MKP/2010",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/841/displayrecords-i-nama-warisan",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.362751,
+          -7.805456
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1322",
+        "nama": "Museum Kereta Kraton Yogyakarta",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Kraton",
+        "alamat": "Jl. Rotowijayan 2",
+        "nomor_sk": "PM.89/PW.007/MKP/2011",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1322/museum-kereta-kraton-yogyakarta",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.35996198654,
+          -7.8088302658128
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4741",
+        "nama": "Tamansari Kraton Yogyakarta",
+        "kategori": "Situs",
+        "kemantren_sumber": "Kraton",
+        "alamat": "",
+        "nomor_sk": "233/M/2023",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4741/displayrecords-i-nama-warisan",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.36673,
+          -7.81512
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4949",
+        "nama": "Rumah Jalan Tirtodipuran 63",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Mantrijeron",
+        "alamat": "Jl. Tirtodipuran 63",
+        "nomor_sk": "303 Tahun 2021",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4949/displayrecords-i-nama-warisan",
+        "status_penetapan": "Bangunan Cagar Budaya",
+        "periodesasi": "Kolonial",
+        "catatan_qa": "Koordinat publik JogjaCagar; cek terhadap SK dan batas kemantren."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.369232,
+          -7.812052
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1841",
+        "nama": "SD Negeri Kintelan Yogyakarta",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Mergangsan",
+        "alamat": "Jl. Brigjen Katamso 163",
+        "nomor_sk": "SK WALKOT Yogyakarta 375/2023",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1841/sd-negeri-kintelan-yogyakarta",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.37425,
+          -7.79746
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "4953",
+        "nama": "Dalem Kepatihan Pakualaman",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Pakualaman",
+        "alamat": "Purwokinanti",
+        "nomor_sk": "33/KEP/2022",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/4953/displayrecords-i-nama-warisan",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.375458,
+          -7.801134
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "741",
+        "nama": "Masjid Agung Pura Pakualaman",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Pakualaman",
+        "alamat": "Jl. Masjid / Sewandanan",
+        "nomor_sk": "PM.89/PW.007/MKP/2011",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/741/masjid-agung-pura-pakualaman",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.37614826857,
+          -7.8009511614206
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1084",
+        "nama": "Pura Pakualaman",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Pakualaman",
+        "alamat": "Jl. Masjid 46",
+        "nomor_sk": "430/M/2024",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1084/puro-pakualaman",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.37566666667,
+          -7.7986666666667
+        ]
+      },
+      "properties": {
+        "id_jogjacagar": "1143",
+        "nama": "SD Pura Pakualaman",
+        "kategori": "Bangunan",
+        "kemantren_sumber": "Pakualaman",
+        "alamat": "Jl. Harjowinatan 15 B",
+        "nomor_sk": "PM.89/PW.007/MKP/2011",
+        "sumber_url": "https://jogjacagar.jogjaprov.go.id/detail/1143/sd-puro-pakualaman",
+        "status_penetapan": "",
+        "periodesasi": "",
+        "catatan_qa": "Data V1; status dan lokasi perlu cek ulang terhadap SK/batas kota."
+      }
+    }
+  ]
+}
